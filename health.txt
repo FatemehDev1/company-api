@@ -1,0 +1,5 @@
+Server Health Check
+CPU Status: OK
+RAM Status: OK
+Disk Status: OK
+Service Status: Running
